@@ -1,0 +1,103 @@
+/* ROFI SQUARED THEME - ADAPTADO A TU ESCRITORIO COMPLETO */
+/* Author: Newman Sanchez (https://github.com) */
+
+* {
+    font:   "FiraCode Nerd Font Medium 12";
+
+    bg0:     #000000;  /* Negro puro para la estructura principal */
+    bg1:     #161616;  /* Gris muy oscuro a juego con tu terminal */
+    fg0:     #aaaaaa;  /* Texto gris medio para los elementos inactivos */
+
+    accent-color:     #ffffff; /* Blanco puro para la app seleccionada */
+    
+    /* CAMBIADO: De gris oscuro a un Gris Plata/Claro brillante de tu paleta */
+    urgent-color:     #dcdcdc; 
+
+    background-color:   transparent;
+    text-color:         @fg0;
+
+    margin:     0;
+    padding:    0;
+    spacing:    0;
+}
+
+window {
+    location:   center;
+    width:      480;
+
+    background-color:   @bg0;
+    border:             1px;        /* Un borde fino para delimitar el negro puro */
+    border-color:       #262626;    /* Gris sutil a juego con tus ventanas */
+}
+
+inputbar {
+    spacing:    8px;
+    padding:    8px;
+
+    background-color:   @bg1;
+}
+
+prompt, entry, element-icon, element-text {
+    vertical-align: 0.5;
+}
+
+prompt {
+    text-color: @accent-color;
+}
+
+textbox {
+    padding:            8px;
+    background-color:   @bg1;
+}
+
+listview {
+    padding:    4px 0;
+    lines:      8;
+    columns:    1;
+
+    fixed-height:   false;
+}
+
+element {
+    padding:    8px;
+    spacing:    8px;
+}
+
+element normal normal {
+    text-color: @fg0;
+}
+
+element normal urgent {
+    text-color: @urgent-color; /* Las letras normales urgentes se verán en gris claro */
+}
+
+element normal active {
+    text-color: @accent-color;
+}
+
+element alternate active {
+    text-color: @accent-color;
+}
+
+element selected {
+    text-color: @bg0; /* El texto se vuelve negro puro al seleccionarlo */
+}
+
+element selected normal, element selected active {
+    background-color:   @accent-color; /* Fondo blanco brillante */
+}
+
+/* CAMBIADO: Al pasar por encima de algo urgente, el fondo se vuelve gris plata y las letras negras */
+element selected urgent {
+    background-color:   @urgent-color;
+    text-color:         @bg0;
+}
+
+element-icon {
+    size:   1.2em;
+    margin: 0 8px 0 0;
+}
+
+element-text {
+    text-color: inherit;
+}
