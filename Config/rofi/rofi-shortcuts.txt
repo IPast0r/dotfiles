@@ -1,0 +1,2 @@
+Name: Rofi apps - Command: rofi -show drun  -show-icons
+Name: Rofi windows - Command: rofi -show window -show-icons -window-format "{c}"
