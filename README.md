@@ -2,6 +2,10 @@
 
 This repo it's just a backup for my personal config files and wallpapers. I originally made this for myself, though if anyone finds it useful, I'm totally fine with that.
 
+<p align="center">
+  <img src="./dotfiles-sample.png" alt="How this config looks" width="600">
+</p>
+
 ## Content
 * **`polybar/`** — My polybar config with some scripts for functionality.
 * **`rofi/`** — My custom theme, in the config I just state the theme.
