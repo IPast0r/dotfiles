@@ -2,6 +2,8 @@
 
 This repo it's just a backup for my personal config files and wallpapers. I originally made this for myself, though if anyone finds it useful, I'm totally fine with that.
 
+<br>
+
 <p align="center">
   <img src="./dotfiles-sample.png" alt="How this config looks" width="800">
 </p>
